@@ -2,7 +2,7 @@ import React, { useState, useEffect, useMemo, useCallback, useRef } from 'react'
 import saloBgImage from './assets/images/salo_7_bg_1784993340426.jpg';
 
 const LOCAL_STORAGE_KEY = 'schedule_data';
-const NAMES = ['ПИВОВАР', 'ФОКС', 'БАГС'];
+const NAMES = ['ПИВОВАР', 'ФОКС', 'ТИТАН'];
 const NPOINT_URL = 'https://api.npoint.io/79a6e300f4fe3e509658';
 
 // Check if running on GitHub Pages or static host without backend API
